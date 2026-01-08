@@ -1,0 +1,35 @@
+File,PredictedClass,Distribution
+HealthySignal_10_proc.mat,Healthy,{'Healthy': 285}
+HealthySignal_11_proc.mat,Healthy,"{'Healthy': 283, 'OuterRace': 2}"
+HealthySignal_12_proc.mat,Healthy,{'Healthy': 285}
+HealthySignal_1_proc.mat,Healthy,"{'Healthy': 284, 'OuterRace': 1}"
+HealthySignal_2_proc.mat,Healthy,{'Healthy': 285}
+HealthySignal_3_proc.mat,Healthy,"{'Healthy': 284, 'OuterRace': 1}"
+HealthySignal_4_proc.mat,Healthy,{'Healthy': 285}
+HealthySignal_5_proc.mat,Healthy,{'Healthy': 285}
+HealthySignal_6_proc.mat,Healthy,{'Healthy': 285}
+HealthySignal_7_proc.mat,Healthy,{'Healthy': 285}
+HealthySignal_8_proc.mat,Healthy,{'Healthy': 285}
+HealthySignal_9_proc.mat,Healthy,{'Healthy': 285}
+InnerRaceFault_Vload_1_proc.mat,InnerRace,{'InnerRace': 285}
+InnerRaceFault_Vload_2_proc.mat,InnerRace,{'InnerRace': 285}
+InnerRaceFault_Vload_3_proc.mat,InnerRace,{'InnerRace': 285}
+InnerRaceFault_Vload_4_proc.mat,InnerRace,{'InnerRace': 285}
+InnerRaceFault_Vload_5_proc.mat,InnerRace,{'InnerRace': 285}
+InnerRaceFault_Vload_6_proc.mat,InnerRace,{'InnerRace': 285}
+InnerRaceFault_Vload_7_proc.mat,InnerRace,{'InnerRace': 285}
+OuterRaceFault_1_proc.mat,OuterRace,{'OuterRace': 285}
+OuterRaceFault_2_proc.mat,OuterRace,"{'OuterRace': 284, 'InnerRace': 1}"
+OuterRaceFault_3_proc.mat,OuterRace,{'OuterRace': 285}
+OuterRaceFault_4_proc.mat,OuterRace,"{'OuterRace': 284, 'Healthy': 1}"
+OuterRaceFault_5_proc.mat,OuterRace,{'OuterRace': 285}
+OuterRaceFault_6_proc.mat,OuterRace,{'OuterRace': 285}
+OuterRaceFault_7_proc.mat,OuterRace,{'OuterRace': 285}
+OuterRaceFault_8_proc.mat,OuterRace,{'OuterRace': 285}
+OuterRaceFault_Vload_1_proc.mat,OuterRace,{'OuterRace': 285}
+OuterRaceFault_Vload_2_proc.mat,OuterRace,"{'OuterRace': 284, 'InnerRace': 1}"
+OuterRaceFault_Vload_3_proc.mat,OuterRace,{'OuterRace': 285}
+OuterRaceFault_Vload_4_proc.mat,OuterRace,{'OuterRace': 285}
+OuterRaceFault_Vload_5_proc.mat,OuterRace,"{'OuterRace': 280, 'InnerRace': 5}"
+OuterRaceFault_Vload_6_proc.mat,OuterRace,"{'OuterRace': 280, 'InnerRace': 5}"
+OuterRaceFault_Vload_7_proc.mat,OuterRace,"{'OuterRace': 283, 'InnerRace': 2}"
