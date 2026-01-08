@@ -69,7 +69,6 @@ Vibration-Analysis-Portafolio/
     - Conteo de archivos por clase predicha.
     - Distribución total de ventanas por clase.
     - Heatmap de distribución por archivo.
-- Evidencia visual clara para el portafolio.
 
 ![imagen1](./assets/image1.png)
 
